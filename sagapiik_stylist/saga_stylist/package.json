@@ -1,4 +1,7 @@
 {
+    "engines": {
+        "node": "26.x"
+    },
     "name": "saga_stylist",
     "private": true,
     "version": "0.0.0",
